@@ -37,3 +37,109 @@
 19. How would you deploy a Spring Boot application using Docker?
 
 20. How would you integrate Docker into Jenkins/GitHub Actions?
+
+
+
+Docker Interview Questions
+1. Docker Fundamentals
+What is Docker, and why is it used in DevOps?
+What is the difference between a Docker image and a Docker container?
+What is the difference between a Docker container and a virtual machine?
+How does Docker work internally?
+What is Docker Engine?
+What is Docker Hub?
+What happens when you run docker run nginx?
+What is the difference between docker create, docker start, and docker run?
+What is the difference between a running, stopped, and exited container?
+How do you list running and stopped containers?
+2. Docker Commands
+How do you pull an image from Docker Hub?
+How do you run a container in detached mode?
+How do you map a host port to a container port?
+How do you access a running container?
+How do you view container logs?
+How do you stop and remove a container?
+How do you remove a Docker image?
+How do you check how much disk space Docker is using?
+How do you inspect a container?
+What is the difference between docker exec and docker attach?
+3. Dockerfile
+What is a Dockerfile?
+Explain the common instructions in a Dockerfile.
+What is the difference between COPY and ADD?
+What is the difference between CMD and ENTRYPOINT?
+What is the difference between RUN and CMD?
+What is the purpose of the EXPOSE instruction?
+What is the purpose of WORKDIR?
+What is the difference between ARG and ENV?
+How do you pass environment variables to a container?
+How do you make a Docker image smaller?
+4. Docker Image & Build
+What happens when you execute docker build?
+What are Docker image layers?
+How does Docker build cache work?
+Why should you order Dockerfile instructions carefully?
+What is a multi-stage Docker build?
+Why would you use a multi-stage Dockerfile?
+How would you reduce Docker image size?
+What is .dockerignore and why is it important?
+How do you tag a Docker image?
+How do you push an image to Docker Hub or a private registry?
+5. Docker Networking
+What are the different Docker network types?
+What is the default Docker bridge network?
+What is a user-defined bridge network?
+How can two Docker containers communicate with each other?
+What is the difference between EXPOSE and -p?
+Explain this command:
+docker run -p 8080:80 nginx
+Why can't you access a container from outside even though the application is running inside it?
+How would you troubleshoot a container that cannot communicate with another container?
+What is Docker DNS?
+What happens if two containers are on different Docker networks?
+6. Docker Volumes & Storage
+Why do we need Docker volumes?
+What is the difference between a Docker volume and a bind mount?
+What happens to data when a container is deleted?
+How do you create and inspect a Docker volume?
+How would you persist MySQL/PostgreSQL data running inside Docker?
+Explain:
+docker run -v mydata:/var/lib/mysql mysql
+When would you use a bind mount instead of a volume?
+7. Docker Compose
+What is Docker Compose?
+Why would you use Docker Compose instead of multiple docker run commands?
+What is a docker-compose.yml file?
+How do services communicate with each other in Docker Compose?
+Explain depends_on.
+How would you run an application with a frontend, backend, and PostgreSQL database using Docker Compose?
+How do you pass environment variables in Docker Compose?
+How do you persist database data in Docker Compose?
+8. Docker Troubleshooting — Very Important
+A container immediately exits after you start it. How would you troubleshoot it?
+Your Docker container is running, but you cannot access the application from the browser. What would you check?
+The application works when you run it manually, but fails inside Docker. How would you troubleshoot it?
+A Docker build is taking 15 minutes even though the application has barely changed. What could be causing this and how would you optimize it?
+Your Docker image is 2 GB. How would you reduce its size?
+A container is continuously restarting. How would you investigate it?
+You have two containers, but they cannot communicate with each other. What would you check?
+Your application inside Docker connects to localhost:5432, but PostgreSQL is running in another container. Why does it fail?
+A Docker container works on your laptop but fails on the Jenkins server. What would you check?
+Docker says port is already allocated. What does this mean and how would you fix it?
+You deleted a container and lost important application data. Why did this happen and how could you have prevented it?
+Docker reports no space left on device. How would you troubleshoot it?
+A container has high CPU usage in production. What commands would you use to investigate?
+A container cannot pull an image from Docker Hub. What could be the possible causes?
+Your application container is healthy, but Nginx returns 502 Bad Gateway. How would you troubleshoot the issue?
+9. Production / Scenario Questions
+How would you securely run a Docker container in production?
+Why should you avoid running containers as root?
+Should passwords and API keys be stored inside a Dockerfile?
+How would you manage secrets in a Docker-based application?
+How would you implement health checks for a Docker container?
+What is the difference between HEALTHCHECK and checking whether a container process is running?
+How would you deploy a new version of a Docker application without significant downtime?
+How would Docker fit into a Jenkins CI/CD pipeline?
+Explain a complete workflow:
+Developer → Git → Jenkins → Docker Build → Registry → Deployment
+If a newly deployed Docker image causes production failure, how would you roll back to the previous version?
