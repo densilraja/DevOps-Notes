@@ -1,0 +1,39 @@
+1. What is Docker?
+
+2. Docker vs VM?
+
+3. Image vs container?
+
+4. What happens when you run docker run?
+
+5. What is a Dockerfile?
+
+6. CMD vs ENTRYPOINT?
+
+7. COPY vs ADD?
+
+8. What is Docker volume?
+
+9. Why do we need Docker networking?
+
+10. How do two containers communicate?
+
+11. What does -p 8080:8080 mean?
+
+12. How do you troubleshoot a failed container?
+
+13. How do you reduce Docker image size?
+
+14. What is Docker Compose?
+
+15. Docker image vs Docker container vs Docker registry?
+
+16. What happens when a container is deleted?
+
+17. How do you persist MySQL data?
+
+18. How do you push an image to Docker Hub?
+
+19. How would you deploy a Spring Boot application using Docker?
+
+20. How would you integrate Docker into Jenkins/GitHub Actions?
