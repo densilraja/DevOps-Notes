@@ -1,0 +1,1933 @@
+Authenticating with public key "Imported-Openssh-Key"
+    +----------------------------------------------------------------------+
+    ¦                 • MobaXterm Personal Edition v26.3 •                 ¦
+    ¦               (SSH client, X server and network tools)               ¦
+    ¦                                                                      ¦
+    ¦ ? SSH session to ubuntu@13.203.195.7                                 ¦
+    ¦   • Direct SSH      :  ?                                             ¦
+    ¦   • SSH compression :  ?                                             ¦
+    ¦   • SSH-browser     :  ?                                             ¦
+    ¦   • X11-forwarding  :  ?  (remote display is forwarded through SSH)  ¦
+    ¦                                                                      ¦
+    ¦ ? For more info, ctrl+click on help or visit our website.            ¦
+    +----------------------------------------------------------------------+
+
+Welcome to Ubuntu 26.04 LTS (GNU/Linux 7.0.0-1006-aws x86_64)
+
+ * Documentation:  https://docs.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Mon Jun 29 09:05:03 UTC 2026
+
+  System load:  0.31              Temperature:           -273.1 C
+  Usage of /:   30.5% of 6.61GB   Processes:             126
+  Memory usage: 29%               Users logged in:       0
+  Swap usage:   0%                IPv4 address for ens5: 172.31.1.74
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+The list of available updates is more than a week old.
+To check for new updates run: sudo apt update
+
+/usr/bin/xauth:  file /home/ubuntu/.Xauthority does not exist
+ubuntu@ip-172-31-1-74:~$
+ubuntu@ip-172-31-1-74:~$ sudo su -
+root@ip-172-31-1-74:~# apt update
+Hit:1 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute InRelease
+Get:2 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates InRelease [1                                                      37 kB]
+Get:3 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-backports InRelease                                                       [136 kB]
+Get:4 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 Pac                                                      kages [16.3 MB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [24                                                      8 kB]
+Get:7 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute/universe Translation                                                      -en [6329 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [64.2                                                       kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [31                                                      .2 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/main amd64 c-n-f Metadat                                                      a [3984 B]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/universe amd64v3 Package                                                      s [126 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en                                                       [39.2 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Component                                                      s [43.2 kB]
+Get:14 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 c-n-f Met                                                      adata [3324 B]
+Get:15 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packa                                                      ges [219 kB]
+Get:16 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-e                                                      n [38.6 kB]
+Get:17 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 Compone                                                      nts [212 B]
+Get:18 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 c-n-f M                                                      etadata [120 B]
+Get:19 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64 Comp                                                      onents [4556 kB]
+Get:20 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64 c-n-                                                      f Metadata [313 kB]
+Get:21 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute/multiverse amd64v3                                                       Packages [291 kB]
+Get:22 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute/multiverse Translat                                                      ion-en [127 kB]
+Get:23 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute/multiverse amd64 Co                                                      mponents [50.0 kB]
+Get:24 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute/multiverse amd64 c-                                                      n-f Metadata [8276 B]
+Get:25 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v                                                      3 Packages [282 kB]
+Get:26 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main Transl                                                      ation-en [74.0 kB]
+Get:27 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64                                                       Components [49.4 kB]
+Get:28 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64                                                       c-n-f Metadata [5244 B]
+Get:29 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe am                                                      d64v3 Packages [159 kB]
+Get:30 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe Tr                                                      anslation-en [50.1 kB]
+Get:31 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe am                                                      d64 Components [62.9 kB]
+Get:32 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe am                                                      d64 c-n-f Metadata [3996 B]
+Get:33 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/restricted                                                       amd64v3 Packages [219 kB]
+Get:34 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/restricted                                                       Translation-en [38.6 kB]
+Get:35 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/multiverse                                                       amd64v3 Packages [3360 B]
+Get:36 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/multiverse                                                       Translation-en [772 B]
+Get:37 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/multiverse                                                       amd64 Components [216 B]
+Get:38 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/multiverse                                                       amd64 c-n-f Metadata [256 B]
+Get:39 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/main amd6                                                      4 Components [212 B]
+Get:40 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/main amd6                                                      4 c-n-f Metadata [112 B]
+Get:41 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/universe                                                       amd64 Components [216 B]
+Get:42 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/universe                                                       amd64 c-n-f Metadata [116 B]
+Get:43 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/restricte                                                      d amd64 Components [216 B]
+Get:44 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/restricte                                                      d amd64 c-n-f Metadata [120 B]
+Get:45 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/multivers                                                      e amd64 Components [216 B]
+Get:46 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/multivers                                                      e amd64 c-n-f Metadata [120 B]
+Fetched 30.1 MB in 4s (7889 kB/s)
+32 packages can be upgraded. Run 'apt list --upgradable' to see them.
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# ls /bin
+ 3cpio                                gnupaste                           nice                        sginfo
+ VGAuthService                        gnupathchk                         nisdomainname               sgm_dd
+ '['                                  gnupinky                           nl                          sgp_dd
+ aa-enabled                           gnupr                              nm                          sh
+ aa-exec                              gnuprintenv                        nohup                       sha1sum
+ aa-features-abi                      gnuprintf                          nproc                       sha224sum
+ acpi_listen                          gnuptx                             nroff                       sha256sum
+ acpidbg                              gnupwd                             nsenter                     sha3-224sum
+ add-apt-repository                   gnureadlink                        nslookup                    sha3-256sum
+ addpart                              gnurealpath                        nstat                       sha3-384sum
+ addr2line                            gnurm                              nsupdate                    sha3-512sum
+ apport-bug                           gnurmdir                           ntfs-3g                     sha384sum
+ apport-cli                           gnuruncon                          ntfs-3g.probe               sha3sum
+ apport-collect                       gnuseq                             ntfscat                     sha512sum
+ apport-unpack                        gnusha1sum                         ntfscluster                 shake128sum
+ appstreamcli                         gnusha224sum                       ntfscmp                     shake256sum
+ apropos                              gnusha256sum                       ntfsdecrypt                 shasum
+ apt                                  gnusha384sum                       ntfsfallocate               showconsolefont
+ apt-add-repository                   gnusha512sum                       ntfsfix                     showkey
+ apt-cache                            gnushred                           ntfsinfo                    shred
+ apt-cdrom                            gnushuf                            ntfsls                      shuf
+ apt-config                           gnusleep                           ntfsmove                    size
+ apt-get                              gnusort                            ntfsrecover                 skill
+ apt-mark                             gnusplit                           ntfssecaudit                slabtop
+ ar                                   gnustat                            ntfstruncate                sleep
+ arch                                 gnustdbuf                          ntfsusermap                 snap
+ as                                   gnustty                            ntfswipe                    snapctl
+ automat-visualize3                   gnusum                             numactl                     snapfuse
+ awk                                  gnusync                            numastat                    snice
+ b2sum                                gnutac                             numfmt                      soelim
+ base32                               gnutail                            objcopy                     sort
+ base64                               gnutee                             objdump                     sos
+ basename                             gnutest                            od                          splain
+ basenc                               gnutimeout                         oem-getlogs                 split
+ bash                                 gnutouch                           on_ac_power                 splitfont
+ bashbug                              gnutr                              openssl                     sqfscat
+ bc                                   gnutrue                            openvt                      sqfstar
+ bits                                 gnutruncate                        os-prober                   ss
+ blkzone                              gnutsort                           pager                       ssh
+ boltctl                              gnutty                             partx                       ssh-add
+ bpftrace                             gnuuname                           passwd                      ssh-agent
+ bpftrace-aotrt                       gnuunexpand                        paste                       ssh-argv0
+ btrfs                                gnuuniq                            patch                       ssh-copy-id
+ btrfs-convert                        gnuunlink                          pathchk                     ssh-import-id
+ btrfs-find-root                      gnuusers                           pcilmr                      ssh-import-id-gh
+ btrfs-image                          gnuvdir                            pdb3                        ssh-import-id-lp
+ btrfs-map-logical                    gnuwc                              pdb3.14                     ssh-keygen
+ btrfs-select-super                   gnuwho                             peekfd                      ssh-keyscan
+ btrfsck                              gnuwhoami                          perf                        stat
+ btrfstune                            gnuyes                             perl                        static-sh
+ busctl                               gp-archive                         perl5.40-x86_64-linux-gnu   stdbuf
+ busybox                              gp-collect-app                     perl5.40.1                  strace
+ c++filt                              gp-display-html                    perlbug                     strace-log-merge
+ c_rehash                             gp-display-src                     perldoc                     streamzip
+ captoinfo                            gp-display-text                    perlivp                     strings
+ cat                                  gpasswd                            perlthanks                  strip
+ catman                               gpg                                pgrep                       stty
+ cftp3                                gpg-agent                          pic                         su
+ chage                                gpg-connect-agent                  pico                        su-rs
+ chardet                              gpg-mail-tube                      piconv                      sudo
+ chardetect                           gpg-wks-client                     pidof                       sudo-rs
+ chattr                               gpgconf                            pidstat                     sudo.ws
+ chcon                                gpgparsemail                       pidwait                     sudoedit
+ chcpu                                gpgsm                              pinentry                    sudoedit-rs
+ chfn                                 gpgsplit                           pinentry-curses             sudoreplay.ws
+ chgrp                                gpgtar                             ping                        sum
+ chmem                                gpgv                               ping4                       switch_root
+ chmod                                gpic                               ping6                       sync
+ choom                                gprof                              pinky                       systemctl
+ chown                                gprofng                            pipesz                      systemd-ac-power
+ chronyc                              gprofng-archive                    pivot_root                  systemd-analyze
+ chroot                               gprofng-collect-app                pkaction                    systemd-ask-password
+ chrt                                 gprofng-display-html               pkcheck                     systemd-cat
+ chsh                                 gprofng-display-src                pkgcli                      systemd-cgls
+ chvt                                 gprofng-display-text               pkill                       systemd-cgtop
+ cifsiostat                           gprofng-gmon                       pkttyagent                  systemd-confext
+ ckbcomp                              grep                               pl2pm                       systemd-creds
+ ckeygen3                             gresource                          pldd                        systemd-cryptenroll
+ cksum                                groff                              plymouth                    systemd-cryptsetup
+ clear                                grog                               pmap                        systemd-delta
+ clear_console                        grops                              pod2html                    systemd-detect-virt
+ cloud-id                             grotty                             pod2man                     systemd-escape
+ cloud-init                           groups                             pod2text                    systemd-firstboot
+ cloud-init-per                       growpart                           pod2usage                   systemd-hwdb
+ cmp                                  grub-editenv                       podchecker                  systemd-id128
+ codepage                             grub-file                          pollinate                   systemd-inhibit
+ col                                  grub-fstest                        pr                          systemd-machine-id-setup
+ colcrt                               grub-glue-efi                      preconv                     systemd-mount
+ colrm                                grub-kbdcomp                       printenv                    systemd-mute-console
+ column                               grub-menulst2cfg                   printf                      systemd-notify
+ comm                                 grub-mkfont                        prlimit                     systemd-path
+ conch3                               grub-mkimage                       pro                         systemd-pty-forward
+ corelist                             grub-mklayout                      prove                       systemd-run
+ coresched                            grub-mknetdir                      prtstat                     systemd-socket-activate
+ coreutils                            grub-mkpasswd-pbkdf2               ps                          systemd-stdio-bridge
+ cp                                   grub-mkrelpath                     psfaddtable                 systemd-sysext
+ cpan                                 grub-mkrescue                      psfgettable                 systemd-sysusers
+ cpan5.40-x86_64-linux-gnu            grub-mkstandalone                  psfstriptable               systemd-tmpfiles
+ cpio                                 grub-mount                         psfxtable                   systemd-tty-ask-password-agent
+ cpupower                             grub-ntldr-img                     pslog                       systemd-umount
+ crontab                              grub-render-label                  pstree                      systemd-vpick
+ csplit                               grub-script-check                  pstree.x11                  tabs
+ ctstat                               grub-syslinux2cfg                  ptar                        tac
+ curl                                 gsettings                          ptardiff                    tail
+ cut                                  gtbl                               ptargrep                    tapestat
+ cvtsudoers.ws                        gunzip                             ptx                         tar
+ dash                                 gzexe                              pwd                         taskset
+ date                                 gzip                               pwdx                        tbl
+ dbus-cleanup-sockets                 h2ph                               py3clean                    tclsh
+ dbus-daemon                          h2xs                               py3compile                  tclsh8.6
+ dbus-monitor                         hardlink                           py3versions                 tcpdump
+ dbus-run-session                     hashsum                            pybabel                     tee
+ dbus-send                            hd                                 pybabel-python3             telnet
+ dbus-update-activation-environment   head                               pydoc3                      tempfile
+ dbus-uuidgen                         helpztags                          pydoc3.14                   test
+ dbxtool                              hexdump                            pygettext3                  tic
+ dd                                   hibinit-agent                      pygettext3.14               time
+ deallocvt                            host                               pygmentize                  timedatectl
+ deb-systemd-helper                   hostid                             pyhtmlizer3                 timeout
+ deb-systemd-invoke                   hostname                           pyserial-miniterm           tkconch3
+ debconf                              hostnamectl                        pyserial-ports              tload
+ debconf-apt-progress                 htop                               python3                     tmux
+ debconf-communicate                  hwe-support-status                 python3.14                  tnftp
+ debconf-copydb                       i386                               pzstd                       toe
+ debconf-escape                       iconv                              qmi-firmware-update         top
+ debconf-set-selections               id                                 qmi-network                 touch
+ debconf-show                         inetutils-telnet                   qmicli                      tput
+ debian-distro-info                   info                               ranlib                      tr
+ delpart                              infobrowser                        rbash                       trace-cmd
+ delv                                 infocmp                            rdma                        tracepath
+ df                                   infotocap                          readelf                     trial3
+ dh_bash-completion                   install                            readlink                    troff
+ dh_installxmlcatalogs                install-info                       realpath                    true
+ diff                                 instmodsh                          red                         truncate
+ diff3                                ionice                             rename.ul                   tset
+ dig                                  iostat                             renice                      tsort
+ dir                                  ip                                 rescan-scsi-bus.sh          tty
+ dircolors                            ipcmk                              reset                       turbostat
+ dirmngr                              ipcrm                              resizecons                  twist3
+ dirmngr-client                       ipcs                               resizepart                  twistd3
+ dirname                              iptables-xml                       resolvectl                  tzselect
+ distro-info                          ischroot                           rev                         ua
+ dmesg                                iscsiadm                           rgrep                       ubuntu-advantage
+ dnsdomainname                        isosize                            rm                          ubuntu-bug
+ do-release-upgrade                   join                               rmdir                       ubuntu-distro-info
+ domainname                           journalctl                         rnano                       ubuntu-security-status
+ dpkg                                 jq                                 routel                      ucf
+ dpkg-deb                             json-patch-jsondiff                rrsync                      ucfq
+ dpkg-divert                          json_pp                            rsync                       ucfr
+ dpkg-maintscript-helper              jsondiff                           rsync-ssl                   uclampset
+ dpkg-query                           jsonpatch                          rtla                        udevadm
+ dpkg-realpath                        jsonpointer                        rtstat                      udisksctl
+ dpkg-split                           jsonschema                         run-parts                   ul
+ dpkg-statoverride                    kbd_mode                           run0                        umount
+ dpkg-trigger                         kbdinfo                            runcon                      uname
+ dracut                               kbxutil                            rview                       unattended-upgrade
+ dracut-catimages                     kernel-install                     rvim                        unattended-upgrades
+ du                                   kill                               sadf                        uncompress
+ dumpkeys                             killall                            sar                         unexpand
+ eatmydata                            kmod                               sar.sysstat                 unicode_start
+ ec2metadata                          kmodsign                           savelog                     unicode_stop
+ echo                                 landscape-sysinfo                  sbattach                    uniq
+ ed                                   ld                                 sbkeysync                   unlink
+ editor                               ld.bfd                             sbsiglist                   unlzma
+ efibootdump                          ld.so                              sbsign                      unmkinitramfs
+ efibootmgr                           ldattach                           sbvarsign                   unshare
+ egrep                                ldd                                sbverify                    unsquashfs
+ eject                                less                               scalar                      unxz
+ elfedit                              lessecho                           scp                         unzstd
+ enc2xs                               lessfile                           screen                      update-alternatives
+ encguess                             lesskey                            screendump                  update-microcode-initrd
+ enosys                               lesspipe                           script                      update-mime-database
+ env                                  lexgrog                            scriptlive                  uptime
+ envsubst                             libnetcfg                          scriptreplay                usb-devices
+ eqn                                  link                               scsi_logging_level          usbhid-dump
+ ex                                   linux-boot-prober                  scsi_mandat                 usbip
+ exch                                 linux-check-removal                scsi_readcap                usbipd
+ expand                               linux-run-hooks                    scsi_ready                  usbreset
+ expiry                               linux-update-symlinks              scsi_satl                   users
+ expr                                 linux-version                      scsi_start                  uuidgen
+ factor                               linux32                            scsi_stop                   uuidparse
+ fadvise                              linux64                            scsi_temperature            varlinkctl
+ fallocate                            ln                                 sdiff                       vcs-run
+ false                                lnstat                             sed                         vdir
+ fgconsole                            loadkeys                           select-editor               vi
+ fgrep                                loadunimap                         sensible-browser            view
+ file                                 locale                             sensible-editor             vim
+ finalrd                              locale-check                       sensible-pager              vim.basic
+ fincore                              localectl                          sensible-terminal           vim.tiny
+ find                                 localedef                          seq                         vimdiff
+ findmnt                              logger                             setarch                     vimtutor
+ flock                                login                              setfont                     visudo-rs
+ fmt                                  loginctl                           setkeycodes                 vm-support
+ fold                                 logname                            setleds                     vmhgfs-fuse
+ free                                 look                               setlogcons                  vmstat
+ ftp                                  lowntfs-3g                         setmetamode                 vmtoolsd
+ fuser                                ls                                 setpci                      vmware-alias-import
+ fusermount                           lsattr                             setpriv                     vmware-checkvm
+ fusermount3                          lsb_release                        setsid                      vmware-hgfsclient
+ fwupdmgr                             lsblk                              setterm                     vmware-namespace-cmd
+ fwupdtool                            lsclocks                           setupcon                    vmware-rpctool
+ gapplication                         lscpu                              sftp                        vmware-toolbox-cmd
+ gawk                                 lsfd                               sg                          vmware-vgauth-cmd
+ gawkbug                              lshw                               sg_bg_ctl                   vmware-vmblock-fuse
+ gdbus                                lsinitramfs                        sg_compare_and_write        vmware-xferlogs
+ geqn                                 lsinitrd                           sg_copy_results             w
+ getconf                              lsipc                              sg_dd                       waitpid
+ getent                               lsirq                              sg_decode_sense             wall
+ getkeycodes                          lslocks                            sg_emc_trespass             watch
+ getopt                               lslogins                           sg_format                   watchgnupg
+ gettext                              lsmem                              sg_get_config               wc
+ gettext.sh                           lsmod                              sg_get_elem_status          wcurl
+ ginstall-info                        lsns                               sg_get_lba_status           wdctl
+ gio                                  lsof                               sg_ident                    wget
+ gio-querymodules                     lspci                              sg_inq                      whatis
+ git                                  lspgpot                            sg_logs                     whereis
+ git-receive-pack                     lspower                            sg_luns                     which
+ git-shell                            lsusb                              sg_map                      which.debianutils
+ git-upload-archive                   lzcat                              sg_map26                    whiptail
+ git-upload-pack                      lzcmp                              sg_modes                    who
+ glib-compile-schemas                 lzdiff                             sg_opcodes                  whoami
+ 'gnu['                               lzegrep                            sg_persist                  x86_64
+ gnuarch                              lzfgrep                            sg_prevent                  x86_64-linux-gnu-addr2line
+ gnub2sum                             lzgrep                             sg_raw                      x86_64-linux-gnu-ar
+ gnubase32                            lzless                             sg_rbuf                     x86_64-linux-gnu-as
+ gnubase64                            lzma                               sg_rdac                     x86_64-linux-gnu-c++filt
+ gnubasename                          lzmainfo                           sg_read                     x86_64-linux-gnu-elfedit
+ gnubasenc                            lzmore                             sg_read_attr                x86_64-linux-gnu-gprof
+ gnucat                               mailmail3                          sg_read_block_limits        x86_64-linux-gnu-ld
+ gnuchcon                             man                                sg_read_buffer              x86_64-linux-gnu-ld.bfd
+ gnuchgrp                             man-recode                         sg_read_long                x86_64-linux-gnu-nm
+ gnuchmod                             mandb                              sg_readcap                  x86_64-linux-gnu-objcopy
+ gnuchown                             manpath                            sg_reassign                 x86_64-linux-gnu-objdump
+ gnucksum                             mapscrn                            sg_referrals                x86_64-linux-gnu-ranlib
+ gnucomm                              markdown-it                        sg_rem_rest_elem            x86_64-linux-gnu-readelf
+ gnucp                                mawk                               sg_rep_density              x86_64-linux-gnu-size
+ gnucsplit                            mbim-network                       sg_rep_pip                  x86_64-linux-gnu-strings
+ gnucut                               mbimcli                            sg_rep_zones                x86_64-linux-gnu-strip
+ gnudate                              mcookie                            sg_requests                 x86_energy_perf_policy
+ gnudd                                md5sum                             sg_reset                    xargs
+ gnudf                                mdig                               sg_reset_wp                 xauth
+ gnudir                               memhog                             sg_rmsn                     xdg-user-dir
+ gnudircolors                         migrate-pubring-from-classic-gpg   sg_rtpg                     xdg-user-dirs-update
+ gnudirname                           migratepages                       sg_safte                    xsubpp
+ gnudu                                migspeed                           sg_sanitize                 xxd
+ gnuecho                              mk_modmap                          sg_sat_datetime             xz
+ gnuenv                               mkdir                              sg_sat_identify             xzcat
+ gnuexpand                            mkfifo                             sg_sat_phy_event            xzcmp
+ gnuexpr                              mknod                              sg_sat_read_gplog           xzdiff
+ gnufactor                            mksquashfs                         sg_sat_set_features         xzegrep
+ gnufalse                             mktemp                             sg_scan                     xzfgrep
+ gnufmt                               mmcli                              sg_seek                     xzgrep
+ gnufold                              mokutil                            sg_senddiag                 xzless
+ gnugroups                            more                               sg_ses                      xzmore
+ gnuhead                              mount                              sg_ses_microcode            yes
+ gnuhostid                            mountpoint                         sg_start                    ypdomainname
+ gnuid                                mpstat                             sg_stpg                     zcat
+ gnuinstall                           mt                                 sg_stream_ctl               zcmp
+ gnujoin                              mt-gnu                             sg_sync                     zdiff
+ gnulink                              mtr                                sg_test_rwbuf               zdump
+ gnuln                                mtr-packet                         sg_timestamp                zegrep
+ gnulogname                           mv                                 sg_turs                     zfgrep
+ gnuls                                namei                              sg_unmap                    zforce
+ gnumd5sum                            nano                               sg_verify                   zgrep
+ gnumkdir                             nawk                               sg_vpd                      zipdetails
+ gnumkfifo                            nc                                 sg_wr_mode                  zless
+ gnumknod                             nc.openbsd                         sg_write_attr               zmore
+ gnumktemp                            neqn                               sg_write_buffer             znew
+ gnumv                                netaddr                            sg_write_long               zstd
+ gnunice                              netcat                             sg_write_same               zstdcat
+ gnunl                                netshaper                          sg_write_verify             zstdgrep
+ gnunohup                             networkctl                         sg_write_x                  zstdless
+ gnunproc                             networkd-dispatcher                sg_xcopy                    zstdmt
+ gnunumfmt                            newgrp                             sg_z_act_query
+ gnuod                                ngettext                           sg_zone
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# pwd
+/root
+root@ip-172-31-1-74:~# man pwd
+root@ip-172-31-1-74:~# date
+Mon Jun 29 09:08:06 UTC 2026
+root@ip-172-31-1-74:~# cal
+Command 'cal' not found, but can be installed with:
+apt install ncal
+root@ip-172-31-1-74:~# apt install ncal
+Installing:
+  ncal
+
+Summary:
+  Upgrading: 0, Installing: 1, Removing: 0, Not Upgrading: 32
+  Download size: 20.9 kB
+  Space needed: 59.4 kB / 4682 MB available
+
+Get:1 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd6                                                             4v3 ncal amd64 12.1.8build1 [20.9 kB]
+Fetched 20.9 kB in 0s (1324 kB/s)
+Selecting previously unselected package ncal.
+(Reading database ... 85303 files and directories currently installed.)
+Preparing to unpack .../ncal_12.1.8build1_amd64v3.deb ...
+Unpacking ncal (12.1.8build1) ...
+Setting up ncal (12.1.8build1) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+Scanning processes...
+Scanning linux images...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# cal
+     June 2026
+Su Mo Tu We Th Fr Sa
+    1  2  3  4  5  6
+ 7  8  9 10 11 12 13
+14 15 16 17 18 19 20
+21 22 23 24 25 26 27
+28 29 30
+
+root@ip-172-31-1-74:~# ls
+snap
+root@ip-172-31-1-74:~# man ls
+root@ip-172-31-1-74:~# ls -a
+.  ..  .bashrc  .lesshst  .profile  .ssh  snap
+root@ip-172-31-1-74:~# ls -l
+total 4
+drwx------ 3 root root 4096 Jun 29 09:04 snap
+root@ip-172-31-1-74:~# ls -al
+total 28
+drwx------  4 root root 4096 Jun 29 09:10 .
+drwxr-xr-x 19 root root 4096 Jun 29 09:04 ..
+-rw-r--r--  1 root root 3106 Apr 20 08:46 .bashrc
+-rw-------  1 root root   20 Jun 29 09:10 .lesshst
+-rw-r--r--  1 root root  132 Apr 20 08:46 .profile
+drwx------  2 root root 4096 Jun 29 09:04 .ssh
+drwx------  3 root root 4096 Jun 29 09:04 snap
+root@ip-172-31-1-74:~# ll
+total 28
+drwx------  4 root root 4096 Jun 29 09:10 ./
+drwxr-xr-x 19 root root 4096 Jun 29 09:04 ../
+-rw-r--r--  1 root root 3106 Apr 20 08:46 .bashrc
+-rw-------  1 root root   20 Jun 29 09:10 .lesshst
+-rw-r--r--  1 root root  132 Apr 20 08:46 .profile
+drwx------  2 root root 4096 Jun 29 09:04 .ssh/
+drwx------  3 root root 4096 Jun 29 09:04 snap/
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# ls
+snap
+root@ip-172-31-1-74:~# cd snap/
+root@ip-172-31-1-74:~/snap# pwd
+/root/snap
+root@ip-172-31-1-74:~/snap# cd ..
+root@ip-172-31-1-74:~# pwd
+/root
+root@ip-172-31-1-74:~# cd snap/amazon-ssm-agent/
+root@ip-172-31-1-74:~/snap/amazon-ssm-agent# pwd
+/root/snap/amazon-ssm-agent
+root@ip-172-31-1-74:~/snap/amazon-ssm-agent# cd
+root@ip-172-31-1-74:~# pwd
+/root
+root@ip-172-31-1-74:~# echo "mhadev"
+mhadev
+root@ip-172-31-1-74:~# echo "mahadev"
+mahadev
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# history
+    1  apt update
+    2  ls /bin
+    3  pwd
+    4  man pwd
+    5  date
+    6  cal
+    7  apt install ncal
+    8  cal
+    9  ls
+   10  man ls
+   11  ls -a
+   12  ls -l
+   13  ls -al
+   14  ll
+   15  ls
+   16  cd snap/
+   17  pwd
+   18  cd ..
+   19  pwd
+   20  cd snap/amazon-ssm-agent/
+   21  pwd
+   22  cd
+   23  pwd
+   24  echo "mhadev"
+   25  echo "mahadev"
+   26  history
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# mkdir happy
+root@ip-172-31-1-74:~# ls
+happy  snap
+root@ip-172-31-1-74:~# pwd
+/root
+root@ip-172-31-1-74:~# cd happy/
+root@ip-172-31-1-74:~/happy# pwd
+/root/happy
+root@ip-172-31-1-74:~/happy# cd
+root@ip-172-31-1-74:~# pwd
+/root
+root@ip-172-31-1-74:~# ls
+happy  snap
+root@ip-172-31-1-74:~# rmdir happy/
+root@ip-172-31-1-74:~# ls
+snap
+root@ip-172-31-1-74:~# rm -rf *
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# touch mahadev.java
+root@ip-172-31-1-74:~# ls
+mahadev.java
+root@ip-172-31-1-74:~# cat mahadev.java
+root@ip-172-31-1-74:~# rm mahadev.java
+root@ip-172-31-1-74:~# ls
+root@ip-172-31-1-74:~# apt install tree
+Installing:
+  tree
+
+Summary:
+  Upgrading: 0, Installing: 1, Removing: 0, Not Upgrading: 32
+  Download size: 53.7 kB
+  Space needed: 125 kB / 4682 MB available
+
+Get:1 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute/unive                                                                     rse amd64v3 tree amd64 2.3.1-1 [53.7 kB]
+Fetched 53.7 kB in 0s (3617 kB/s)
+Selecting previously unselected package tree.
+(Reading database ... 85310 files and directories currently installe                                                                     d.)
+Preparing to unpack .../tree_2.3.1-1_amd64v3.deb ...
+Unpacking tree (2.3.1-1) ...
+Setting up tree (2.3.1-1) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+Scanning processes...
+Scanning linux images...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on
+ this host.
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# tree
+.
+
+0 directories, 0 files
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# vi/vim  ^C
+root@ip-172-31-1-74:~# nano   ^C
+root@ip-172-31-1-74:~# cat    ^C
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# ls
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# vi sam.txt
+root@ip-172-31-1-74:~# cat sam.txt
+binoop
+root@ip-172-31-1-74:~# vim sam.txt
+root@ip-172-31-1-74:~# cat sam.txt
+binoop
+shiva
+root@ip-172-31-1-74:~# nano sam.txt
+root@ip-172-31-1-74:~# ctrl + x  --> y --> enter   ^C
+root@ip-172-31-1-74:~# cat sam.txt
+binoop
+shiva
+aishu
+root@ip-172-31-1-74:~# cat > sam.txt
+raja
+nagu
+vivek
+chai ^C
+root@ip-172-31-1-74:~# cat sam.txt 7 6 5 1 2 4^C
+root@ip-172-31-1-74:~# cat sam.txt
+raja
+nagu
+vivek
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# cat >> sam.txt
+chai
+satwik
+^C
+root@ip-172-31-1-74:~# cat sam.txt
+raja
+nagu
+vivek
+chai
+satwik
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# tree
+.
++-- sam.txt
+
+1 directory, 1 file
+root@ip-172-31-1-74:~# mkdir jsp
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# tree
+.
++-- jsp
++-- sam.txt
+
+2 directories, 1 file
+root@ip-172-31-1-74:~# cp sam.txt jsp/
+root@ip-172-31-1-74:~# tree
+.
++-- jsp
+¦   +-- sam.txt
++-- sam.txt
+
+2 directories, 2 files
+root@ip-172-31-1-74:~# rm sam.txt
+root@ip-172-31-1-74:~# tree
+.
++-- jsp
+    +-- sam.txt
+
+2 directories, 1 file
+root@ip-172-31-1-74:~# cp jsp/sam.txt ./
+root@ip-172-31-1-74:~# tree
+.
++-- jsp
+¦   +-- sam.txt
++-- sam.txt
+
+2 directories, 2 files
+root@ip-172-31-1-74:~# rm jsp/sam.txt
+root@ip-172-31-1-74:~# tree
+.
++-- jsp
++-- sam.txt
+
+2 directories, 1 file
+root@ip-172-31-1-74:~# mv sam.txt jsp/
+root@ip-172-31-1-74:~# tree
+.
++-- jsp
+    +-- sam.txt
+
+2 directories, 1 file
+root@ip-172-31-1-74:~# mv jsp/sam.txt ./
+root@ip-172-31-1-74:~# tree
+.
++-- jsp
++-- sam.txt
+
+2 directories, 1 file
+root@ip-172-31-1-74:~# cp sam.txt jsp/
+root@ip-172-31-1-74:~# tree
+.
++-- jsp
+¦   +-- sam.txt
++-- sam.txt
+
+2 directories, 2 files
+root@ip-172-31-1-74:~# mv sam.txt dam.txt
+root@ip-172-31-1-74:~# tree
+.
++-- dam.txt
++-- jsp
+    +-- sam.txt
+
+2 directories, 2 files
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# ls
+dam.txt  jsp
+root@ip-172-31-1-74:~# rmdir jsp/
+rmdir: failed to remove 'jsp/': Directory not empty
+root@ip-172-31-1-74:~# rm -rf jsp/
+root@ip-172-31-1-74:~# touch a.js b.js c.js
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# ls
+a.js  b.js  c.js  dam.txt
+root@ip-172-31-1-74:~# rm -rf *.js
+root@ip-172-31-1-74:~# ls
+dam.txt
+root@ip-172-31-1-74:~# rm -rf *
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# ls
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# echo "mahadev" >> sam.txt
+root@ip-172-31-1-74:~# ls
+sam.txt
+root@ip-172-31-1-74:~# ls -l
+total 4
+-rw-r--r-- 1 root root 8 Jun 29 09:33 sam.txt
+root@ip-172-31-1-74:~# chmod 777 sam.txt
+root@ip-172-31-1-74:~# ls -l
+total 4
+-rwxrwxrwx 1 root root 8 Jun 29 09:33 sam.txt
+root@ip-172-31-1-74:~# chmod 400 sam.txt
+root@ip-172-31-1-74:~# ls -l
+total 4
+-r-------- 1 root root 8 Jun 29 09:33 sam.txt
+root@ip-172-31-1-74:~# man chown
+root@ip-172-31-1-74:~# chown USER:GROUP sam.txt    ^C
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# man uname
+root@ip-172-31-1-74:~# uname
+Linux
+root@ip-172-31-1-74:~# uname -a
+Linux ip-172-31-1-74 7.0.0-1006-aws #6-Ubuntu SMP PREEMPT Tue May 26 12                                                                  :04:34 UTC 2026 x86_64 GNU/Linux
+root@ip-172-31-1-74:~# uname -r
+7.0.0-1006-aws
+root@ip-172-31-1-74:~# uname -o
+GNU/Linux
+root@ip-172-31-1-74:~# uname -n
+ip-172-31-1-74
+root@ip-172-31-1-74:~# hostnamectl
+  Static hostname: ip-172-31-1-74
+        Icon name: computer-vm
+          Chassis: vm ??
+Chassis Asset Tag: Amazon EC2
+       Machine ID: ec2eb078387c2045c6ffc3e030ce16db
+          Boot ID: aac16a9b032444289bc1142e21e6c61e
+     Product UUID: ec2eb078-387c-2045-c6ff-c3e030ce16db
+   Virtualization: amazon
+ Operating System: Ubuntu 26.04 LTS
+           Kernel: Linux 7.0.0-1006-aws
+     Architecture: x86-64
+  Hardware Vendor: Amazon EC2
+   Hardware Model: t3.micro
+  Hardware Serial: ec2eb078-387c-2045-c6ff-c3e030ce16db
+ Firmware Version: 1.0
+    Firmware Date: Mon 2017-10-16
+     Firmware Age: 8y 8month 1w 5d
+root@ip-172-31-1-74:~# uptime
+ 09:55:54 up 51 min,  2 users,  load average: 0.00, 0.02, 0.00
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# ps
+    PID TTY          TIME CMD
+   1455 pts/1    00:00:00 sudo
+   1456 pts/1    00:00:00 su
+   1458 pts/1    00:00:00 bash
+  21102 pts/1    00:00:00 ps
+root@ip-172-31-1-74:~# man ps
+root@ip-172-31-1-74:~# ps aux
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMM                                                                  AND
+root           1  0.0  1.7  25236 16064 ?        Ss   09:04   0:02 /sbi
+root           2  0.0  0.0      0     0 ?        S    09:04   0:00 [kth
+root           3  0.0  0.0      0     0 ?        S    09:04   0:00 [poo
+root           4  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root           5  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root           6  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root           7  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root           8  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          10  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          12  0.0  0.0      0     0 ?        I    09:04   0:00 [kwo
+root          13  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          14  0.0  0.0      0     0 ?        S    09:04   0:00 [kso
+root          15  0.0  0.0      0     0 ?        I    09:04   0:00 [rcu
+root          16  0.0  0.0      0     0 ?        S    09:04   0:00 [rcu
+root          17  0.0  0.0      0     0 ?        S    09:04   0:00 [rcu
+root          18  0.0  0.0      0     0 ?        S    09:04   0:00 [mig
+root          19  0.0  0.0      0     0 ?        S    09:04   0:00 [kpr
+root          20  0.0  0.0      0     0 ?        S    09:04   0:00 [idl
+root          21  0.0  0.0      0     0 ?        S    09:04   0:00 [cpu
+root          22  0.0  0.0      0     0 ?        S    09:04   0:00 [cpu
+root          23  0.0  0.0      0     0 ?        S    09:04   0:00 [idl
+root          24  0.0  0.0      0     0 ?        S    09:04   0:00 [mig
+root          25  0.0  0.0      0     0 ?        S    09:04   0:00 [kso
+root          27  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          28  0.0  0.0      0     0 ?        S    09:04   0:00 [kde
+root          29  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          30  0.0  0.0      0     0 ?        I    09:04   0:00 [rcu
+root          31  0.0  0.0      0     0 ?        I    09:04   0:00 [rcu
+root          32  0.0  0.0      0     0 ?        S    09:04   0:00 [kau
+root          33  0.0  0.0      0     0 ?        S    09:04   0:00 [khu
+root          34  0.0  0.0      0     0 ?        S    09:04   0:00 [oom
+root          36  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          38  0.0  0.0      0     0 ?        S    09:04   0:00 [kco
+root          39  0.0  0.0      0     0 ?        SN   09:04   0:00 [ksm
+root          40  0.0  0.0      0     0 ?        SN   09:04   0:00 [khu
+root          41  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          42  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          43  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          44  0.0  0.0      0     0 ?        S    09:04   0:00 [irq
+root          46  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          47  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          48  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          49  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          50  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          51  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          52  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          53  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          54  0.0  0.0      0     0 ?        S    09:04   0:00 [wat
+root          55  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          56  0.0  0.0      0     0 ?        S    09:04   0:00 [ksw
+root          57  0.0  0.0      0     0 ?        S    09:04   0:00 [ecr
+root          58  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          59  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          60  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          61  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          62  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          63  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          65  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          66  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          67  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          69  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          80  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root          81  0.0  0.0      0     0 ?        S    09:04   0:00 [jbd
+root          82  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root         117  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root         129  0.0  1.7  50252 16224 ?        S<s  09:04   0:00 /usr
+root         145  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root         146  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root         178  0.0  1.0 279208  9364 ?        SLsl 09:04   0:00 /usr
+systemd+     195  0.0  1.5  22588 14128 ?        Ss   09:04   0:00 /usr
+root         202  0.0  1.4  39028 13616 ?        Ss   09:04   0:00 /usr
+root         203  0.0  0.0      0     0 ?        S    09:04   0:00 [psi
+root         257  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root         261  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root         268  0.0  0.0      0     0 ?        I    09:04   0:00 [kwo
+root         292  0.0  0.0      0     0 ?        S    09:04   0:00 [jbd
+root         293  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root         350  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+root         532  0.0  0.0      0     0 ?        I<   09:04   0:00 [kwo
+systemd+     595  0.0  1.3  24640 12324 ?        Ss   09:04   0:00 /usr
+root         650  0.0  0.2   2824  2028 ?        Ss   09:04   0:00 /usr
+root         651  0.0  0.2   2908  2012 ?        Ss   09:04   0:00 /bin
+message+     652  0.0  0.5   8760  5340 ?        Ss   09:04   0:00 @dbu
+root         659  0.0  0.4  80796  3908 ?        Ssl  09:04   0:00 /usr
+root         661  0.0  3.2  46808 29824 ?        Ss   09:04   0:00 /usr
+polkitd      663  0.0  1.0 381776 10224 ?        Ssl  09:04   0:00 /usr
+root         667  0.0  4.2 2033140 39776 ?       Ssl  09:04   0:00 /usr
+root         669  0.0  0.9  18084  9084 ?        Ss   09:04   0:00 /usr
+root         670  0.0  1.5 543220 14760 ?        Ssl  09:04   0:00 /usr
+_chrony      730  0.0  1.2  24224 11544 ?        S    09:04   0:00 /usr
+_chrony      733  0.0  0.2  11936  2420 ?        S    09:04   0:00 /usr
+root         749  0.0  3.4 126208 32268 ?        Ssl  09:04   0:00 /usr
+root         779  0.0  1.4 391088 13148 ?        Ssl  09:04   0:00 /usr
+syslog       800  0.0  0.6 220304  5652 ?        Ssl  09:04   0:00 /usr
+root         856  0.0  0.3   7488  2972 ?        Ss   09:04   0:00 /usr
+root         901  0.0  0.2   8280  2688 ttyS0    Ss+  09:04   0:00 /usr
+root         927  0.0  0.2   8236  2560 tty1     Ss+  09:04   0:00 /usr
+root        1018  0.0  0.8  10712  7668 ?        Ss   09:04   0:00 sshd
+root        1076  0.0  0.0      0     0 ?        S    09:04   0:00 [psi
+root        1078  0.0  2.2 1833012 21120 ?       Ssl  09:04   0:00 /sna
+root        1145  0.0  1.2  18120 11756 ?        Ss   09:05   0:00 sshd
+root        1147  0.0  1.2  18112 11812 ?        Ss   09:05   0:00 sshd
+ubuntu      1152  0.0  1.3  21796 12504 ?        Ss   09:05   0:00 /usr
+ubuntu      1154  0.0  0.4  22732  4160 ?        S    09:05   0:00 (sd-
+ubuntu      1326  0.0  0.8  18408  7748 ?        S    09:05   0:00 sshd
+ubuntu      1358  0.1  0.9  18644  8664 ?        S    09:05   0:03 sshd
+ubuntu      1361  0.0  0.5   9280  5456 pts/0    Ss   09:05   0:00 -bas
+ubuntu      1363  0.1  0.3   7960  3716 ?        Ss   09:05   0:05 bash
+ubuntu      1366  0.0  0.2   2852  2180 ?        Ss   09:05   0:00 /usr
+root        1453  0.0  0.6  12568  5724 pts/0    S+   09:05   0:00 sudo
+root        1455  0.0  0.2  12568  2328 pts/1    Ss   09:05   0:00 sudo
+root        1456  0.0  0.5  11288  4880 pts/1    S    09:05   0:00 su -
+root        1458  0.0  0.6   9400  5668 pts/1    S    09:05   0:00 -bas
+root        5525  0.0  0.0      0     0 ?        I    09:15   0:00 [kwo
+root        7065  0.0  0.0      0     0 ?        I    09:19   0:00 [kwo
+root       11739  0.0  0.0      0     0 ?        I    09:30   0:00 [kwo
+root       15147  0.0  0.0      0     0 ?        I    09:40   0:00 [kwo
+root       18928  0.0  0.0      0     0 ?        I    09:50   0:00 [kwo
+root       19539  0.0  0.0      0     0 ?        I    09:52   0:00 [kwo
+root       21006  0.0  0.0      0     0 ?        I    09:56   0:00 [kwo
+ubuntu     21213  0.0  0.7  15860  7428 ?        S    09:56   0:00 slee
+root       21219  0.0  0.4   9960  4148 pts/1    R+   09:56   0:00 ps a
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# top
+top - 09:57:25 up 53 min,  2 users,  load average: 0.02, 0.02, 0.00
+Tasks: 121 total,   1 running, 120 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.3 us,  0.7 sy,  0.0 ni, 99.0 id,  0.0 wa,  0.0 hi,  0.0 si,
+MiB Mem :    908.7 total,    183.5 free,    325.8 used,    514.5 buff/c
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.    582.9 avail
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+
+      1 root      20   0   25236  16064  10920 S   0.0   1.7   0:02.16
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00
+      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00
+     10 root       0 -20       0      0      0 I   0.0   0.0   0:00.00
+     12 root      20   0       0      0      0 I   0.0   0.0   0:00.48
+     13 root       0 -20       0      0      0 I   0.0   0.0   0:00.00
+     14 root      20   0       0      0      0 S   0.0   0.0   0:00.03
+     15 root      20   0       0      0      0 I   0.0   0.0   0:00.53
+     16 root      20   0       0      0      0 S   0.0   0.0   0:00.00
+     17 root      20   0       0      0      0 S   0.0   0.0   0:00.00
+     18 root      rt   0       0      0      0 S   0.0   0.0   0:00.02
+     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00
+     20 root     -51   0       0      0      0 S   0.0   0.0   0:00.00
+     21 root      20   0       0      0      0 S   0.0   0.0   0:00.00
+     22 root      20   0       0      0      0 S   0.0   0.0   0:00.00
+     23 root     -51   0       0      0      0 S   0.0   0.0   0:00.00
+     24 root      rt   0       0      0      0 S   0.0   0.0   0:00.01
+root@ip-172-31-1-74:~# htop
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# kill PID   ^C
+root@ip-172-31-1-74:~# kill 1234    ^C
+root@ip-172-31-1-74:~# kill -9 KILL    ^C
+root@ip-172-31-1-74:~# kill -9 PID    ^C
+root@ip-172-31-1-74:~# fkill app.jar     ^C
+root@ip-172-31-1-74:~# lsof -i :8080     ^C
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# fdisk -l
+Disk /dev/loop0: 28.2 MiB, 29569024 bytes, 57752 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop1: 73.98 MiB, 77574144 bytes, 151512 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop2: 49.26 MiB, 51654656 bytes, 100888 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/nvme0n1: 8 GiB, 8589934592 bytes, 16777216 sectors
+Disk model: Amazon Elastic Block Store
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 4096 bytes / 4096 bytes
+Disklabel type: gpt
+Disk identifier: 0B64F468-012B-4FD3-AA7C-AA3D2C2EC5ED
+
+Device            Start      End  Sectors  Size Type
+/dev/nvme0n1p1  2324480 16777182 14452703  6.9G Linux root (x86-64)
+/dev/nvme0n1p13    2048  2097152  2095105 1023M Linux extended boot
+/dev/nvme0n1p14 2099200  2107391     8192    4M BIOS boot
+/dev/nvme0n1p15 2107392  2324479   217088  106M EFI System
+
+Partition table entries are not in disk order.
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# lsblk
+NAME         MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+loop0          7:0    0 28.2M  1 loop /snap/amazon-ssm-agent/13009
+loop1          7:1    0   74M  1 loop /snap/core22/2411
+loop2          7:2    0 49.3M  1 loop /snap/snapd/26865
+nvme0n1      259:0    0    8G  0 disk
++-nvme0n1p1  259:1    0  6.9G  0 part /
++-nvme0n1p13 259:2    0 1023M  0 part /boot
++-nvme0n1p14 259:3    0    4M  0 part
++-nvme0n1p15 259:4    0  106M  0 part /boot/efi
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# man df
+root@ip-172-31-1-74:~# df
+Filesystem      1K-blocks    Used Available Use% Mounted on
+/dev/root         6931592 2344788   4570420  34% /
+tmpfs              465264       0    465264   0% /dev/shm
+tmpfs              186108     908    185200   1% /run
+efivarfs              128       4       120   3% /sys/firmware/efi/efiv                                                                  ars
+tmpfs              465264       0    465264   0% /tmp
+none                 1024       0      1024   0% /run/credentials/syste                                                                  md-journald.service
+none                 1024       0      1024   0% /run/credentials/syste                                                                  md-resolved.service
+/dev/nvme0n1p13   1012140   97548    845832  11% /boot
+/dev/nvme0n1p15    106832    6414    100418   7% /boot/efi
+none                 1024       0      1024   0% /run/credentials/syste                                                                  md-networkd.service
+none                 1024       0      1024   0% /run/credentials/getty                                                                  @tty1.service
+none                 1024       0      1024   0% /run/credentials/seria                                                                  l-getty@ttyS0.service
+tmpfs               93052       8     93044   1% /run/user/1000
+root@ip-172-31-1-74:~# df -h
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        6.7G  2.3G  4.4G  34% /
+tmpfs            455M     0  455M   0% /dev/shm
+tmpfs            182M  908K  181M   1% /run
+efivarfs         128K  3.1K  120K   3% /sys/firmware/efi/efivars
+tmpfs            455M     0  455M   0% /tmp
+none             1.0M     0  1.0M   0% /run/credentials/systemd-journald.ser                                                             vice
+none             1.0M     0  1.0M   0% /run/credentials/systemd-resolved.ser                                                             vice
+/dev/nvme0n1p13  989M   96M  827M  11% /boot
+/dev/nvme0n1p15  105M  6.3M   99M   7% /boot/efi
+none             1.0M     0  1.0M   0% /run/credentials/systemd-networkd.ser                                                             vice
+none             1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+none             1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyS0.s                                                             ervice
+tmpfs             91M  8.0K   91M   1% /run/user/1000
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# df -ah
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        6.7G  2.3G  4.4G  34% /
+devtmpfs         240M     0  240M   0% /dev
+proc                0     0     0    - /proc
+sysfs               0     0     0    - /sys
+securityfs          0     0     0    - /sys/kernel/security
+tmpfs            455M     0  455M   0% /dev/shm
+devpts              0     0     0    - /dev/pts
+tmpfs            182M  908K  181M   1% /run
+cgroup2             0     0     0    - /sys/fs/cgroup
+none                0     0     0    - /sys/fs/pstore
+efivarfs         128K  3.1K  120K   3% /sys/firmware/efi/efivars
+bpf                 0     0     0    - /sys/fs/bpf
+systemd-1           -     -     -    - /proc/sys/fs/binfmt_misc
+hugetlbfs           0     0     0    - /dev/hugepages
+debugfs             0     0     0    - /sys/kernel/debug
+tracefs             0     0     0    - /sys/kernel/tracing
+tmpfs            455M     0  455M   0% /tmp
+mqueue              0     0     0    - /dev/mqueue
+none             1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+configfs            0     0     0    - /sys/kernel/config
+fusectl             0     0     0    - /sys/fs/fuse/connections
+none             1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/loop0        29M   29M     0 100% /snap/amazon-ssm-agent/13009
+/dev/loop2        50M   50M     0 100% /snap/snapd/26865
+/dev/loop1        74M   74M     0 100% /snap/core22/2411
+/dev/nvme0n1p13  989M   96M  827M  11% /boot
+/dev/nvme0n1p15  105M  6.3M   99M   7% /boot/efi
+binfmt_misc         0     0     0    - /proc/sys/fs/binfmt_misc
+none             1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none             1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+none             1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyS0.service
+tmpfs             91M  8.0K   91M   1% /run/user/1000
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# man du
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# touch a.js b.js c.jhs
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# tree
+.
++-- a.js
++-- b.js
++-- c.jhs
++-- sam.txt
+
+1 directory, 4 files
+root@ip-172-31-1-74:~# du
+8       ./.ssh
+4       ./.local/share/nano
+8       ./.local/share
+12      ./.local
+4       ./.config/procps
+8       ./.config/htop
+16      ./.config
+60      .
+root@ip-172-31-1-74:~# du -h
+8.0K    ./.ssh
+4.0K    ./.local/share/nano
+8.0K    ./.local/share
+12K     ./.local
+4.0K    ./.config/procps
+8.0K    ./.config/htop
+16K     ./.config
+60K     .
+root@ip-172-31-1-74:~# du -ah
+4.0K    ./.ssh/authorized_keys
+8.0K    ./.ssh
+4.0K    ./.local/share/nano
+8.0K    ./.local/share
+12K     ./.local
+0       ./a.js
+4.0K    ./.lesshst
+0       ./c.jhs
+4.0K    ./.bashrc
+0       ./b.js
+4.0K    ./sam.txt
+4.0K    ./.viminfo
+4.0K    ./.config/procps
+4.0K    ./.config/htop/htoprc
+8.0K    ./.config/htop
+16K     ./.config
+4.0K    ./.profile
+60K     .
+root@ip-172-31-1-74:~# free
+               total        used        free      shared  buff/cache   available
+Mem:          930528      330128      189292        2792      529376      600400
+Swap:              0           0           0
+root@ip-172-31-1-74:~# free -h
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       321Mi       185Mi       2.7Mi       517Mi       587Mi
+Swap:             0B          0B          0B
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# ifconfig
+Command 'ifconfig' not found, but can be installed with:
+apt install net-tools
+root@ip-172-31-1-74:~# apt install net-tools
+Installing:
+  net-tools
+
+Summary:
+  Upgrading: 0, Installing: 1, Removing: 0, Not Upgrading: 32
+  Download size: 152 kB
+  Space needed: 680 kB / 4680 MB available
+
+Get:1 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 net-too                                                      ls amd64 2.10-2ubuntu1 [152 kB]
+Fetched 152 kB in 0s (7978 kB/s)
+Selecting previously unselected package net-tools.
+(Reading database ... 85317 files and directories currently installed.)
+Preparing to unpack .../net-tools_2.10-2ubuntu1_amd64v3.deb ...
+Unpacking net-tools (2.10-2ubuntu1) ...
+Setting up net-tools (2.10-2ubuntu1) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+Scanning processes...
+Scanning linux images...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# apt install net-tools     ^C
+root@ip-172-31-1-74:~# ifconfig
+ens5: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 9001
+        inet 172.31.1.74  netmask 255.255.240.0  broadcast 172.31.15.255
+        inet6 fe80::876:71ff:fe88:eddb  prefixlen 64  scopeid 0x20<link>
+        ether 0a:76:71:88:ed:db  txqueuelen 1000  (Ethernet)
+        RX packets 46629  bytes 33054972 (33.0 MB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 45328  bytes 5761424 (5.7 MB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 174  bytes 18663 (18.6 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 174  bytes 18663 (18.6 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@ip-172-31-1-74:~# ip address
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default q                                                      len 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute
+       valid_lft forever preferred_lft forever
+2: ens5: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9001 qdisc mq state UP group default                                                       qlen 1000
+    link/ether 0a:76:71:88:ed:db brd ff:ff:ff:ff:ff:ff
+    altname enp0s5
+    altname enx0a767188eddb
+    inet 172.31.1.74/20 metric 100 brd 172.31.15.255 scope global dynamic ens5
+       valid_lft 3528sec preferred_lft 3528sec
+    inet6 fe80::876:71ff:fe88:eddb/64 scope link proto kernel_ll
+       valid_lft forever preferred_lft forever
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# ping google.com
+PING google.com (142.251.222.110) 56(84) bytes of data.
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=1 ttl=114 time                                                      =1.70 ms
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=2 ttl=114 time                                                      =1.73 ms
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=3 ttl=114 time                                                      =1.73 ms
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=4 ttl=114 time                                                      =1.72 ms
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=5 ttl=114 time                                                      =1.72 ms
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=6 ttl=114 time                                                      =1.71 ms
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=7 ttl=114 time                                                      =1.71 ms
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=8 ttl=114 time                                                      =1.72 ms
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=9 ttl=114 time                                                      =1.74 ms
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=10 ttl=114 tim                                                      e=1.74 ms
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=11 ttl=114 tim                                                      e=1.73 ms
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=12 ttl=114 tim                                                      e=1.86 ms
+64 bytes from pnbomb-az-in-f14.1e100.net (142.251.222.110): icmp_seq=13 ttl=114 tim                                                      e=1.72 ms
+^C
+--- google.com ping statistics ---
+13 packets transmitted, 13 received, 0% packet loss, time 12023ms
+rtt min/avg/max/mdev = 1.696/1.731/1.863/0.039 ms
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# traceroute
+Command 'traceroute' not found, but can be installed with:
+apt install inetutils-traceroute  # version 2:2.7-2ubuntu1.1, or
+apt install traceroute            # version 1:2.1.6-1build1
+root@ip-172-31-1-74:~# apt install traceroute
+Installing:
+  traceroute
+
+Summary:
+  Upgrading: 0, Installing: 1, Removing: 0, Not Upgrading: 32
+  Download size: 54.7 kB
+  Space needed: 162 kB / 4679 MB available
+
+Get:1 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 tra                                                      ceroute amd64 1:2.1.6-1build1 [54.7 kB]
+Fetched 54.7 kB in 0s (3471 kB/s)
+Selecting previously unselected package traceroute.
+(Reading database ... 85345 files and directories currently installed.)
+Preparing to unpack .../traceroute_1%3a2.1.6-1build1_amd64v3.deb ...
+Unpacking traceroute (1:2.1.6-1build1) ...
+Setting up traceroute (1:2.1.6-1build1) ...
+update-alternatives: using /usr/bin/traceroute.db to provide /usr/bin/traceroute (t                                                      raceroute) in auto mode
+update-alternatives: using /usr/bin/traceroute6.db to provide /usr/bin/traceroute6                                                       (traceroute6) in auto mode
+update-alternatives: using /usr/bin/lft.db to provide /usr/bin/lft (lft) in auto mo                                                      de
+update-alternatives: using /usr/bin/traceproto.db to provide /usr/bin/traceproto (t                                                      raceproto) in auto mode
+update-alternatives: using /usr/sbin/tcptraceroute.db to provide /usr/sbin/tcptrace                                                      route (tcptraceroute) in auto mode
+Processing triggers for man-db (2.13.1-1build1) ...
+Scanning processes...
+Scanning linux images...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# traceroute google.com
+traceroute to google.com (142.250.70.110), 30 hops max, 60 byte packets
+ 1  242.6.252.135 (242.6.252.135)  1.669 ms * 242.6.252.133 (242.6.252.133)  1.675                                                       ms
+ 2  * * *
+ 3  99.82.178.53 (99.82.178.53)  1.862 ms *  1.325 ms
+ 4  * * *
+ 5  216.239.58.18 (216.239.58.18)  2.292 ms 142.251.69.104 (142.251.69.104)  3.032                                                       ms 72.14.237.10 (72.14.237.10)  1.386 ms
+ 6  108.170.250.146 (108.170.250.146)  9.422 ms 192.178.86.241 (192.178.86.241)  1.                                                      891 ms  1.832 ms
+ 7  142.250.209.71 (142.250.209.71)  1.621 ms  1.827 ms 142.250.226.135 (142.250.22                                                      6.135)  3.388 ms
+ 8  pnbomb-ac-in-f14.1e100.net (142.250.70.110)  1.222 ms 192.178.86.239 (192.178.8                                                      6.239)  2.009 ms  1.878 ms
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# nslookup flipkart.com
+Server:         127.0.0.53
+Address:        127.0.0.53#53
+
+Non-authoritative answer:
+Name:   flipkart.com
+Address: 163.53.76.86
+
+root@ip-172-31-1-74:~# man netstat
+root@ip-172-31-1-74:~# n
+root@ip-172-31-1-74:~# netstat
+Active Internet connections (w/o servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State
+tcp        0    160 ip-172-31-1-74.ap-s:ssh 106.51.72.234.act:59006 ESTABLISHED
+tcp        0      0 ip-172-31-1-74.ap-s:ssh 106.51.72.234.act:59007 ESTABLISHED
+Active UNIX domain sockets (w/o servers)
+Proto RefCnt Flags       Type       State         I-Node   Path
+unix  2      [ ]         DGRAM      CONNECTED     8686     /run/chrony/chronyd.sock
+unix  3      [ ]         STREAM     CONNECTED     9512     /run/systemd/journal/std                                                      out
+unix  2      [ ]         DGRAM                    11608    /run/user/1000/systemd/n                                                      otify
+unix  3      [ ]         SEQPACKET  CONNECTED     8687
+unix  3      [ ]         STREAM     CONNECTED     11958
+unix  3      [ ]         STREAM     CONNECTED     12145
+unix  3      [ ]         STREAM     CONNECTED     9900
+unix  3      [ ]         DGRAM      CONNECTED     931      /run/systemd/notify
+unix  3      [ ]         SEQPACKET  CONNECTED     8688
+unix  3      [ ]         STREAM     CONNECTED     9901
+unix  2      [ ]         DGRAM                    1278     /run/systemd/journal/sys                                                      log
+unix  2      [ ]         DGRAM      CONNECTED     12578
+unix  2      [ ]         DGRAM      CONNECTED     9680
+unix  14     [ ]         DGRAM      CONNECTED     1282     /run/systemd/journal/dev                                                      -log
+unix  3      [ ]         STREAM     CONNECTED     9800
+unix  8      [ ]         DGRAM      CONNECTED     955      /run/systemd/journal/soc                                                      ket
+unix  3      [ ]         STREAM     CONNECTED     8033     /run/systemd/journal/std                                                      out
+unix  3      [ ]         STREAM     CONNECTED     12146
+unix  3      [ ]         DGRAM      CONNECTED     7798
+unix  3      [ ]         STREAM     CONNECTED     8548
+unix  3      [ ]         DGRAM      CONNECTED     8035
+unix  3      [ ]         STREAM     CONNECTED     8962
+unix  3      [ ]         STREAM     CONNECTED     1702     /run/systemd/journal/std                                                      out
+unix  3      [ ]         DGRAM      CONNECTED     932
+unix  3      [ ]         STREAM     CONNECTED     12150
+unix  3      [ ]         STREAM     CONNECTED     7761     /run/systemd/journal/std                                                      out
+unix  3      [ ]         STREAM     CONNECTED     9366
+unix  3      [ ]         STREAM     CONNECTED     9230
+unix  3      [ ]         STREAM     CONNECTED     9799
+unix  3      [ ]         STREAM     CONNECTED     65638
+unix  3      [ ]         DGRAM      CONNECTED     936
+unix  3      [ ]         STREAM     CONNECTED     2299
+unix  3      [ ]         STREAM     CONNECTED     11920
+unix  2      [ ]         DGRAM      CONNECTED     8871
+unix  2      [ ]         DGRAM      CONNECTED     11576
+unix  3      [ ]         STREAM     CONNECTED     9579     /run/systemd/journal/std                                                      out
+unix  3      [ ]         DGRAM      CONNECTED     7800
+unix  3      [ ]         DGRAM      CONNECTED     11610
+unix  3      [ ]         DGRAM      CONNECTED     8036
+unix  3      [ ]         STREAM     CONNECTED     9977     /run/systemd/journal/std                                                      out
+unix  3      [ ]         STREAM     CONNECTED     8602     /run/dbus/system_bus_soc                                                      ket
+unix  3      [ ]         DGRAM      CONNECTED     11609
+unix  3      [ ]         STREAM     CONNECTED     9408     /run/dbus/system_bus_soc                                                      ket
+unix  3      [ ]         STREAM     CONNECTED     8509
+unix  3      [ ]         STREAM     CONNECTED     12149
+unix  3      [ ]         STREAM     CONNECTED     12148
+unix  3      [ ]         DGRAM      CONNECTED     935
+unix  2      [ ]         DGRAM      CONNECTED     65108
+unix  3      [ ]         DGRAM      CONNECTED     11614
+unix  3      [ ]         STREAM     CONNECTED     65112    /run/dbus/system_bus_soc                                                      ket
+unix  3      [ ]         STREAM     CONNECTED     2300     /run/systemd/journal/std                                                      out
+unix  3      [ ]         DGRAM      CONNECTED     933
+unix  3      [ ]         STREAM     CONNECTED     11959
+unix  3      [ ]         STREAM     CONNECTED     10427
+unix  3      [ ]         STREAM     CONNECTED     9892
+unix  3      [ ]         STREAM     CONNECTED     8879
+unix  3      [ ]         DGRAM      CONNECTED     7799
+unix  3      [ ]         STREAM     CONNECTED     8145     /run/systemd/journal/std                                                      out
+unix  3      [ ]         STREAM     CONNECTED     7760
+unix  3      [ ]         STREAM     CONNECTED     9031     /run/systemd/journal/std                                                      out
+unix  3      [ ]         STREAM     CONNECTED     10765    /run/systemd/journal/std                                                      out
+unix  3      [ ]         STREAM     CONNECTED     12147
+unix  3      [ ]         STREAM     CONNECTED     9511
+unix  3      [ ]         DGRAM      CONNECTED     11613
+unix  3      [ ]         STREAM     CONNECTED     8102     /run/systemd/journal/std                                                      out
+unix  3      [ ]         STREAM     CONNECTED     10176
+unix  3      [ ]         STREAM     CONNECTED     9197     /run/dbus/system_bus_soc                                                      ket
+unix  2      [ ]         DGRAM      CONNECTED     8701
+unix  3      [ ]         DGRAM      CONNECTED     11612
+unix  3      [ ]         STREAM     CONNECTED     8133     /run/systemd/journal/std                                                      out
+unix  2      [ ]         STREAM     CONNECTED     11519
+unix  2      [ ]         DGRAM      CONNECTED     1710
+unix  3      [ ]         STREAM     CONNECTED     8605     /run/dbus/system_bus_soc                                                      ket
+unix  2      [ ]         DGRAM      CONNECTED     10724
+unix  3      [ ]         STREAM     CONNECTED     10177    /run/dbus/system_bus_soc                                                      ket
+unix  3      [ ]         DGRAM      CONNECTED     7801
+unix  3      [ ]         STREAM     CONNECTED     10169
+unix  3      [ ]         STREAM     CONNECTED     65640    /run/systemd/journal/std                                                      out
+unix  3      [ ]         STREAM     CONNECTED     9025
+unix  3      [ ]         STREAM     CONNECTED     8132     /run/systemd/journal/std                                                      out
+unix  3      [ ]         STREAM     CONNECTED     8600
+unix  2      [ ]         DGRAM      CONNECTED     8678
+unix  2      [ ]         DGRAM      CONNECTED     12143
+unix  3      [ ]         STREAM     CONNECTED     9458     /run/systemd/journal/std                                                      out
+unix  2      [ ]         DGRAM      CONNECTED     1386
+unix  2      [ ]         DGRAM      CONNECTED     2327
+unix  3      [ ]         STREAM     CONNECTED     2219     /run/systemd/journal/std                                                      out
+unix  3      [ ]         STREAM     CONNECTED     8882     /run/dbus/system_bus_soc                                                      ket
+unix  3      [ ]         STREAM     CONNECTED     8046     /run/systemd/journal/std                                                      out
+unix  3      [ ]         STREAM     CONNECTED     8599
+unix  2      [ ]         DGRAM      CONNECTED     9046
+unix  3      [ ]         STREAM     CONNECTED     12151
+unix  3      [ ]         DGRAM      CONNECTED     934
+unix  3      [ ]         STREAM     CONNECTED     9576
+unix  3      [ ]         STREAM     CONNECTED     8470
+unix  2      [ ]         DGRAM      CONNECTED     11586
+unix  3      [ ]         STREAM     CONNECTED     8124     /run/systemd/journal/std                                                      out
+unix  3      [ ]         DGRAM      CONNECTED     8009
+unix  3      [ ]         STREAM     CONNECTED     8603     /run/dbus/system_bus_soc                                                      ket
+unix  3      [ ]         STREAM     CONNECTED     2218
+unix  3      [ ]         STREAM     CONNECTED     11565
+unix  3      [ ]         STREAM     CONNECTED     11919
+unix  3      [ ]         DGRAM      CONNECTED     937
+unix  3      [ ]         STREAM     CONNECTED     8126
+unix  2      [ ]         STREAM     CONNECTED     10696
+unix  3      [ ]         DGRAM      CONNECTED     11611
+unix  3      [ ]         STREAM     CONNECTED     10792    /run/dbus/system_bus_soc                                                      ket
+unix  3      [ ]         STREAM     CONNECTED     9457
+unix  3      [ ]         STREAM     CONNECTED     10481    /run/systemd/journal/std                                                      out
+unix  3      [ ]         STREAM     CONNECTED     8604     /run/dbus/system_bus_soc                                                      ket
+unix  3      [ ]         STREAM     CONNECTED     65111
+unix  2      [ ]         DGRAM      CONNECTED     11681
+unix  3      [ ]         STREAM     CONNECTED     8522
+unix  3      [ ]         STREAM     CONNECTED     1700
+unix  3      [ ]         STREAM     CONNECTED     12152
+unix  3      [ ]         STREAM     CONNECTED     8983     /run/dbus/system_bus_soc                                                      ket
+unix  2      [ ]         DGRAM      CONNECTED     7787
+unix  2      [ ]         DGRAM      CONNECTED     8598
+unix  3      [ ]         STREAM     CONNECTED     8531
+unix  3      [ ]         DGRAM      CONNECTED     8008
+unix  2      [ ]         DGRAM      CONNECTED     1431
+unix  3      [ ]         STREAM     CONNECTED     8437
+unix  3      [ ]         STREAM     CONNECTED     9369     /run/systemd/resolve.hoo                                                      k/io.systemd.Network
+unix  2      [ ]         DGRAM      CONNECTED     8381
+unix  3      [ ]         STREAM     CONNECTED     9241     @17a14efcb7a664d9/bus/sy                                                      stemd/bus-api-system
+unix  3      [ ]         STREAM     CONNECTED     8729     @b4c03f9df3006848/bus/sy                                                      stemd-logind/system
+unix  3      [ ]         STREAM     CONNECTED     7917     @b2286bf441a94cf5/bus/sy                                                      stemd-network/bus-api-network
+unix  3      [ ]         STREAM     CONNECTED     7918     @f0ad496c6c102f11/bus/sy                                                      stemd-resolve/bus-api-resolve
+unix  2      [ ]         DGRAM                    1715     @7668989287775544518
+unix  3      [ ]         STREAM     CONNECTED     11616    @e4618252f9fc43e/bus/sys                                                      temd/bus-system
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# netstat -tuln
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State
+tcp        0      0 127.0.0.54:53           0.0.0.0:*               LISTEN
+tcp        0      0 127.0.0.1:6010          0.0.0.0:*               LISTEN
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN
+tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN
+tcp6       0      0 :::22                   :::*                    LISTEN
+tcp6       0      0 ::1:6010                :::*                    LISTEN
+udp        0      0 127.0.0.1:323           0.0.0.0:*
+udp        0      0 127.0.0.54:53           0.0.0.0:*
+udp        0      0 127.0.0.53:53           0.0.0.0:*
+udp        0      0 172.31.1.74:68          0.0.0.0:*
+udp6       0      0 ::1:323                 :::*
+root@ip-172-31-1-74:~# man ss
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# ss
+RTNETLINK answers: Invalid argument
+Netid State  Recv-Q Send-Q                                           Local Address:                                                      Port                                           Peer Address:Port
+u_dgr ESTAB  0      0                                     /run/chrony/chronyd.sock                                                       8686                                                      * 0
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       9512                                                      * 9511
+u_seq ESTAB  0      0                                                            *                                                       8687                                                      * 8688
+u_str ESTAB  0      0                                                            *                                                       11958                                                     * 11959
+u_str ESTAB  0      0                                                            *                                                       12145                                                     * 12146
+u_str ESTAB  0      0                                                            *                                                       9900                                                      * 9901
+u_dgr ESTAB  0      0                                          /run/systemd/notify                                                       931                                                       * 0
+u_seq ESTAB  0      0                                                            *                                                       8688                                                      * 8687
+u_str ESTAB  0      0                                                            *                                                       9901                                                      * 9900
+u_dgr ESTAB  0      0                                                            *                                                       12578                                                     * 1282
+u_dgr ESTAB  0      0                                                            *                                                       9680                                                      * 1282
+u_dgr ESTAB  0      0                                 /run/systemd/journal/dev-log                                                       1282                                                      * 0
+u_str ESTAB  0      0                                                            *                                                       9800                                                      * 9799
+u_dgr ESTAB  0      0                                  /run/systemd/journal/socket                                                       955                                                       * 0
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       8033                                                      * 8437
+u_str ESTAB  0      0                                                            *                                                       12146                                                     * 12145
+u_dgr ESTAB  0      0                                                            *                                                       7798                                                      * 7799
+u_str ESTAB  0      0                                                            *                                                       8548                                                      * 8145
+u_dgr ESTAB  0      0                                                            *                                                       8035                                                      * 8036
+u_str ESTAB  0      0                                                            *                                                       8962                                                      * 8983
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       1702                                                      * 1700
+u_dgr ESTAB  0      0                                                            *                                                       932                                                       * 933
+u_str ESTAB  0      0                                                            *                                                       12150                                                     * 12149
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       7761                                                      * 7760
+u_str ESTAB  0      0                                                            *                                                       9366                                                      * 9369
+u_str ESTAB  0      0                                                            *                                                       9230                                                      * 8604
+u_str ESTAB  0      0                                                            *                                                       9799                                                      * 9800
+u_str ESTAB  0      0                                                            *                                                       65638                                                     * 65640
+u_dgr ESTAB  0      0                                                            *                                                       936                                                       * 937
+u_str ESTAB  0      0                                                            *                                                       2299                                                      * 2300
+u_str ESTAB  0      0                                                            *                                                       11920                                                     * 11919
+u_dgr ESTAB  0      0                                                            *                                                       8871                                                      * 1282
+u_dgr ESTAB  0      0                                                            *                                                       11576                                                     * 1282
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       9579                                                      * 9576
+u_dgr ESTAB  0      0                                                            *                                                       7800                                                      * 7801
+u_dgr ESTAB  0      0                                                            *                                                       11610                                                     * 11609
+u_dgr ESTAB  0      768                                                          *                                                       8036                                                      * 8035
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       9977                                                      * 10427
+u_str ESTAB  0      0                                  /run/dbus/system_bus_socket                                                       8602                                                      * 7917
+u_dgr ESTAB  0      0                                                            *                                                       11609                                                     * 11610
+u_str ESTAB  0      0                                  /run/dbus/system_bus_socket                                                       9408                                                      * 8729
+u_str ESTAB  0      0                                                            *                                                       8509                                                      * 8102
+u_str ESTAB  0      0                                                            *                                                       12149                                                     * 12150
+u_str ESTAB  0      0                                                            *                                                       12148                                                     * 12147
+u_dgr ESTAB  0      0                                                            *                                                       935                                                       * 934
+u_dgr ESTAB  0      0                                                            *                                                       65108                                                     * 1282
+u_dgr ESTAB  0      0                                                            *                                                       11614                                                     * 11613
+u_str ESTAB  0      0                                  /run/dbus/system_bus_socket                                                       65112                                                     * 65111
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       2300                                                      * 2299
+u_dgr ESTAB  0      0                                                            *                                                       933                                                       * 932
+u_str ESTAB  0      0                                                            *                                                       11959                                                     * 11958
+u_str ESTAB  0      0                                                            *                                                       10427                                                     * 9977
+u_str ESTAB  0      0                                                            *                                                       9892                                                      * 9197
+u_str ESTAB  0      0                                                            *                                                       8879                                                      * 8882
+u_dgr ESTAB  0      0                                                            *                                                       7799                                                      * 7798
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       8145                                                      * 8548
+u_str ESTAB  0      0                                                            *                                                       7760                                                      * 7761
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       9031                                                      * 9025
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       10765                                                     * 11565
+u_str ESTAB  0      0                                                            *                                                       12147                                                     * 12148
+u_str ESTAB  0      0                                                            *                                                       9511                                                      * 9512
+u_dgr ESTAB  0      0                                                            *                                                       11613                                                     * 11614
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       8102                                                      * 8509
+u_str ESTAB  0      0                                                            *                                                       10176                                                     * 10177
+u_str ESTAB  0      0                                  /run/dbus/system_bus_socket                                                       9197                                                      * 9892
+u_dgr ESTAB  0      0                                                            *                                                       8701                                                      * 955
+u_dgr ESTAB  0      0                                                            *                                                       11612                                                     * 11611
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       8133                                                      * 8531
+u_str ESTAB  0      0                                                            *                                                       11519                                                     * 0
+u_dgr ESTAB  0      0                                                            *                                                       1710                                                      * 955
+u_str ESTAB  0      0                                  /run/dbus/system_bus_socket                                                       8605                                                      * 9241
+u_dgr ESTAB  0      0                                                            *                                                       10724                                                     * 1282
+u_str ESTAB  0      0                                  /run/dbus/system_bus_socket                                                       10177                                                     * 10176
+u_dgr ESTAB  0      0                                                            *                                                       7801                                                      * 7800
+u_str ESTAB  0      0                                                            *                                                       10169                                                     * 10481
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       65640                                                     * 65638
+u_str ESTAB  0      0                                                            *                                                       9025                                                      * 9031
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       8132                                                      * 8126
+u_str ESTAB  0      0                                                            *                                                       8600                                                      * 8599
+u_dgr ESTAB  0      0                                                            *                                                       8678                                                      * 1282
+u_dgr ESTAB  0      0                                                            *                                                       12143                                                     * 1282
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       9458                                                      * 9457
+u_dgr ESTAB  0      0                                                            *                                                       1386                                                      * 931
+u_dgr ESTAB  0      0                                                            *                                                       2327                                                      * 955
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       2219                                                      * 2218
+u_str ESTAB  0      0                                  /run/dbus/system_bus_socket                                                       8882                                                      * 8879
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       8046                                                      * 8470
+u_str ESTAB  0      0                                                            *                                                       8599                                                      * 8600
+u_dgr ESTAB  0      0                                                            *                                                       9046                                                      * 1282
+u_str ESTAB  0      0                                                            *                                                       12151                                                     * 12152
+u_dgr ESTAB  0      0                                                            *                                                       934                                                       * 935
+u_str ESTAB  0      0                                                            *                                                       9576                                                      * 9579
+u_str ESTAB  0      0                                                            *                                                       8470                                                      * 8046
+u_dgr ESTAB  0      0                                                            *                                                       11586                                                     * 955
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       8124                                                      * 8522
+u_dgr ESTAB  0      768                                                          *                                                       8009                                                      * 8008
+u_str ESTAB  0      0                                  /run/dbus/system_bus_socket                                                       8603                                                      * 7918
+u_str ESTAB  0      0                                                            *                                                       2218                                                      * 2219
+u_str ESTAB  0      0                                                            *                                                       11565                                                     * 10765
+u_str ESTAB  0      0                                                            *                                                       11919                                                     * 11920
+u_dgr ESTAB  0      0                                                            *                                                       937                                                       * 936
+u_str ESTAB  0      0                                                            *                                                       8126                                                      * 8132
+u_str ESTAB  0      0                                                            *                                                       10696                                                     * 0
+u_dgr ESTAB  0      0                                                            *                                                       11611                                                     * 11612
+u_str ESTAB  0      0                                  /run/dbus/system_bus_socket                                                       10792                                                     * 11616
+u_str ESTAB  0      0                                                            *                                                       9457                                                      * 9458
+u_str ESTAB  0      0                                  /run/systemd/journal/stdout                                                       10481                                                     * 10169
+u_str ESTAB  0      0                                  /run/dbus/system_bus_socket                                                       8604                                                      * 9230
+u_str ESTAB  0      0                                                            *                                                       65111                                                     * 65112
+u_dgr ESTAB  0      0                                                            *                                                       11681                                                     * 1282
+u_str ESTAB  0      0                                                            *                                                       8522                                                      * 8124
+u_str ESTAB  0      0                                                            *                                                       1700                                                      * 1702
+u_str ESTAB  0      0                                                            *                                                       12152                                                     * 12151
+u_str ESTAB  0      0                                  /run/dbus/system_bus_socket                                                       8983                                                      * 8962
+u_dgr ESTAB  0      0                                                            *                                                       7787                                                      * 955
+u_dgr ESTAB  0      0                                                            *                                                       8598                                                      * 1282
+u_str ESTAB  0      0                                                            *                                                       8531                                                      * 8133
+u_dgr ESTAB  0      0                                                            *                                                       8008                                                      * 8009
+u_dgr ESTAB  0      0                                                            *                                                       1431                                                      * 955
+u_str ESTAB  0      0                                                            *                                                       8437                                                      * 8033
+u_str ESTAB  0      0                 /run/systemd/resolve.hook/io.systemd.Network                                                       9369                                                      * 9366
+u_dgr ESTAB  0      0                                                            *                                                       8381                                                      * 1282
+u_str ESTAB  0      0                 @17a14efcb7a664d9/bus/systemd/bus-api-system                                                       9241                                                      * 8605
+u_str ESTAB  0      0                  @b4c03f9df3006848/bus/systemd-logind/system                                                       8729                                                      * 9408
+u_str ESTAB  0      0        @b2286bf441a94cf5/bus/systemd-network/bus-api-network                                                       7917                                                      * 8602
+u_str ESTAB  0      0        @f0ad496c6c102f11/bus/systemd-resolve/bus-api-resolve                                                       7918                                                      * 8603
+u_str ESTAB  0      0                      @e4618252f9fc43e/bus/systemd/bus-system                                                       11616                                                     * 10792
+icmp6 UNCONN 0      0                                                       *%ens5:                                                      ipv6-icmp                                                 *:*
+tcp   ESTAB  0      0                                                  172.31.1.74:                                                      ssh                                           106.51.72.234:59006
+tcp   ESTAB  0      0                                                  172.31.1.74:                                                      ssh                                           106.51.72.234:59007
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# ss -tuln
+Netid   State    Recv-Q   Send-Q        Local Address:Port     Peer Address:Port
+udp     UNCONN   0        0                 127.0.0.1:323           0.0.0.0:*
+udp     UNCONN   0        0                127.0.0.54:53            0.0.0.0:*
+udp     UNCONN   0        0             127.0.0.53%lo:53            0.0.0.0:*
+udp     UNCONN   0        0          172.31.1.74%ens5:68            0.0.0.0:*
+udp     UNCONN   0        0                     [::1]:323              [::]:*
+tcp     LISTEN   0        4096             127.0.0.54:53            0.0.0.0:*
+tcp     LISTEN   0        128               127.0.0.1:6010          0.0.0.0:*
+tcp     LISTEN   0        4096                0.0.0.0:22            0.0.0.0:*
+tcp     LISTEN   0        4096          127.0.0.53%lo:53            0.0.0.0:*
+tcp     LISTEN   0        4096                   [::]:22               [::]:*
+tcp     LISTEN   0        128                   [::1]:6010             [::]:*
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# wget https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.119/bi                                                         n/apache-tomcat-9.0.119.tar.gz
+--2026-06-29 10:10:35--  https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.119/bin/a                                                         pache-tomcat-9.0.119.tar.gz
+Resolving dlcdn.apache.org (dlcdn.apache.org)... 151.101.2.132, 2a04:4e42::644
+Connecting to dlcdn.apache.org (dlcdn.apache.org)|151.101.2.132|:443... connecte                                                         d.
+HTTP request sent, awaiting response... 200 OK
+Length: 13143984 (13M) [application/x-gzip]
+Saving to: ‘apache-tomcat-9.0.119.tar.gz’
+
+apache-tomcat-9.0.1 100%[===================>]  12.53M  --.-KB/s    in 0.03s
+
+2026-06-29 10:10:35 (430 MB/s) - ‘apache-tomcat-9.0.119.tar.gz’ saved [13143984/                                                         13143984]
+
+root@ip-172-31-1-74:~# ls
+a.js  apache-tomcat-9.0.119.tar.gz  b.js  c.jhs  sam.txt
+root@ip-172-31-1-74:~# rm -rf *
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# ls
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# curl localhost:80
+curl: (7) Failed to connect to localhost port 80 after 0 ms: Could not connect to s                                                      erver
+root@ip-172-31-1-74:~# apt install nginx -y
+Installing:
+  nginx
+
+Installing dependencies:
+  nginx-common
+
+Suggested packages:
+  fcgiwrap  nginx-doc  ssl-cert
+
+Summary:
+  Upgrading: 0, Installing: 2, Removing: 0, Not Upgrading: 32
+  Download size: 664 kB
+  Space needed: 1876 kB / 4679 MB available
+
+Get:1 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3                                                       nginx-common all 1.28.3-2ubuntu1.6 [37.3 kB]
+Get:2 http://ap-south-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3                                                       nginx amd64 1.28.3-2ubuntu1.6 [627 kB]
+Fetched 664 kB in 0s (28.8 MB/s)
+Preconfiguring packages ...
+Selecting previously unselected package nginx-common.
+(Reading database ... 85365 files and directories currently installed.)
+Preparing to unpack .../nginx-common_1.28.3-2ubuntu1.6_all.deb ...
+Unpacking nginx-common (1.28.3-2ubuntu1.6) ...
+Selecting previously unselected package nginx.
+Preparing to unpack .../nginx_1.28.3-2ubuntu1.6_amd64v3.deb ...
+Unpacking nginx (1.28.3-2ubuntu1.6) ...
+Setting up nginx-common (1.28.3-2ubuntu1.6) ...
+Created symlink '/etc/systemd/system/multi-user.target.wants/nginx.service' ? '/usr                                                      /lib/systemd/system/nginx.service'.
+Setting up nginx (1.28.3-2ubuntu1.6) ...
+ * Upgrading binary nginx                                                   [ OK ]
+Processing triggers for man-db (2.13.1-1build1) ...
+Processing triggers for ufw (0.36.2-9build1) ...
+Scanning processes...
+Scanning linux images...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# curl localhost:80
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to nginx!</title>
+<style>
+html { color-scheme: light dark; }
+body { width: 35em; margin: 0 auto;
+font-family: Tahoma, Verdana, Arial, sans-serif; }
+</style>
+</head>
+<body>
+<h1>Welcome to nginx!</h1>
+<p>If you see this page, the nginx web server is successfully installed and
+working. Further configuration is required.</p>
+
+<p>For online documentation and support please refer to
+<a href="http://nginx.org/">nginx.org</a>.<br/>
+Commercial support is available at
+<a href="http://nginx.com/">nginx.com</a>.</p>
+
+<p><em>Thank you for using nginx.</em></p>
+</body>
+</html>
+root@ip-172-31-1-74:~# apt remove  nginx -y
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+
+REMOVING:
+  nginx
+
+Summary:
+  Upgrading: 0, Installing: 0, Removing: 1, Not Upgrading: 32
+  Freed space: 1644 kB
+
+(Reading database ... 85411 files and directories currently installed.)
+Removing nginx (1.28.3-2ubuntu1.6) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# curl localhost:80
+curl: (7) Failed to connect to localhost port 80 after 0 ms: Could not connect to s                                                      erver
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# curl -O https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.119                                                         /bin/apache-tomcat-9.0.119.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+100 12.53M 100 12.53M   0      0 217.2M      0                              0
+root@ip-172-31-1-74:~# ls
+apache-tomcat-9.0.119.tar.gz
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# history
+    1  apt update
+    2  ls /bin
+    3  pwd
+    4  man pwd
+    5  date
+    6  cal
+    7  apt install ncal
+    8  cal
+    9  ls
+   10  man ls
+   11  ls -a
+   12  ls -l
+   13  ls -al
+   14  ll
+   15  ls
+   16  cd snap/
+   17  pwd
+   18  cd ..
+   19  pwd
+   20  cd snap/amazon-ssm-agent/
+   21  pwd
+   22  cd
+   23  pwd
+   24  echo "mhadev"
+   25  echo "mahadev"
+   26  history
+   27  mkdir happy
+   28  ls
+   29  pwd
+   30  cd happy/
+   31  pwd
+   32  cd
+   33  pwd
+   34  ls
+   35  rmdir happy/
+   36  ls
+   37  rm -rf *
+   38  touch mahadev.java
+   39  ls
+   40  cat mahadev.java
+   41  rm mahadev.java
+   42  ls
+   43  apt install tree
+   44  tree
+   45  ls
+   46  vi sam.txt
+   47  cat sam.txt
+   48  vim sam.txt
+   49  cat sam.txt
+   50  nano sam.txt
+   51  cat sam.txt
+   52  cat > sam.txt
+   53  cat sam.txt
+   54  cat >> sam.txt
+   55  cat sam.txt
+   56  tree
+   57  mkdir jsp
+   58  tree
+   59  cp sam.txt jsp/
+   60  tree
+   61  rm sam.txt
+   62  tree
+   63  cp jsp/sam.txt ./
+   64  tree
+   65  rm jsp/sam.txt
+   66  tree
+   67  mv sam.txt jsp/
+   68  tree
+   69  mv jsp/sam.txt ./
+   70  tree
+   71  cp sam.txt jsp/
+   72  tree
+   73  mv sam.txt dam.txt
+   74  tree
+   75  ls
+   76  rmdir jsp/
+   77  rm -rf jsp/
+   78  touch a.js b.js c.js
+   79  ls
+   80  rm -rf *.js
+   81  ls
+   82  rm -rf *
+   83  ls
+   84  echo "mahadev" >> sam.txt
+   85  ls
+   86  ls -l
+   87  chmod 777 sam.txt
+   88  ls -l
+   89  chmod 400 sam.txt
+   90  ls -l
+   91  man chown
+   92  man uname
+   93  uname
+   94  uname -a
+   95  uname -r
+   96  uname -o
+   97  uname -n
+   98  hostnamectl
+   99  uptime
+  100  ps
+  101  man ps
+  102  ps aux
+  103  top
+  104  htop
+  105  fdisk -l
+  106  lsblk
+  107  man df
+  108  df
+  109  df -h
+  110  df -ah
+  111  man du
+  112  touch a.js b.js c.jhs
+  113  tree
+  114  du
+  115  du -h
+  116  du -ah
+  117  free
+  118  free -h
+  119  ifconfig
+  120  apt install net-tools
+  121  ifconfig
+  122  ip address
+  123  ping google.com
+  124  traceroute
+  125  apt install traceroute
+  126  traceroute google.com
+  127  nslookup flipkart.com
+  128  man netstat
+  129  netstat
+  130  netstat -tuln
+  131  man ss
+  132  ss
+  133  ss -tuln
+  134  wget https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.119/bin/apache-tomcat-                                                         9.0.119.tar.gz
+  135  ls
+  136  rm -rf *
+  137  ls
+  138  curl localhost:80
+  139  apt install nginx -y
+  140  curl localhost:80
+  141  apt remove  nginx -y
+  142  curl localhost:80
+  143  curl -O https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.119/bin/apache-tomc                                                         at-9.0.119.tar.gz
+  144  ls
+  145  history
+root@ip-172-31-1-74:~#
+root@ip-172-31-1-74:~# history
+    1  apt update
+    2  ls /bin
+    3  pwd
+    4  man pwd
+    5  date
+    6  cal
+    7  apt install ncal
+    8  cal
+    9  ls
+   10  man ls
+   11  ls -a
+   12  ls -l
+   13  ls -al
+   14  ll
+   15  ls
+   16  cd snap/
+   17  pwd
+   18  cd ..
+   19  pwd
+   20  cd snap/amazon-ssm-agent/
+   21  pwd
+   22  cd
+   23  pwd
+   24  echo "mhadev"
+   25  echo "mahadev"
+   26  history
+   27  mkdir happy
+   28  ls
+   29  pwd
+   30  cd happy/
+   31  pwd
+   32  cd
+   33  pwd
+   34  ls
+   35  rmdir happy/
+   36  ls
+   37  rm -rf *
+   38  touch mahadev.java
+   39  ls
+   40  cat mahadev.java
+   41  rm mahadev.java
+   42  ls
+   43  apt install tree
+   44  tree
+   45  ls
+   46  vi sam.txt
+   47  cat sam.txt
+   48  vim sam.txt
+   49  cat sam.txt
+   50  nano sam.txt
+   51  cat sam.txt
+   52  cat > sam.txt
+   53  cat sam.txt
+   54  cat >> sam.txt
+   55  cat sam.txt
+   56  tree
+   57  mkdir jsp
+   58  tree
+   59  cp sam.txt jsp/
+   60  tree
+   61  rm sam.txt
+   62  tree
+   63  cp jsp/sam.txt ./
+   64  tree
+   65  rm jsp/sam.txt
+   66  tree
+   67  mv sam.txt jsp/
+   68  tree
+   69  mv jsp/sam.txt ./
+   70  tree
+   71  cp sam.txt jsp/
+   72  tree
+   73  mv sam.txt dam.txt
+   74  tree
+   75  ls
+   76  rmdir jsp/
+   77  rm -rf jsp/
+   78  touch a.js b.js c.js
+   79  ls
+   80  rm -rf *.js
+   81  ls
+   82  rm -rf *
+   83  ls
+   84  echo "mahadev" >> sam.txt
+   85  ls
+   86  ls -l
+   87  chmod 777 sam.txt
+   88  ls -l
+   89  chmod 400 sam.txt
+   90  ls -l
+   91  man chown
+   92  man uname
+   93  uname
+   94  uname -a
+   95  uname -r
+   96  uname -o
+   97  uname -n
+   98  hostnamectl
+   99  uptime
+  100  ps
+  101  man ps
+  102  ps aux
+  103  top
+  104  htop
+  105  fdisk -l
+  106  lsblk
+  107  man df
+  108  df
+  109  df -h
+  110  df -ah
+  111  man du
+  112  touch a.js b.js c.jhs
+  113  tree
+  114  du
+  115  du -h
+  116  du -ah
+  117  free
+  118  free -h
+  119  ifconfig
+  120  apt install net-tools
+  121  ifconfig
+  122  ip address
+  123  ping google.com
+  124  traceroute
+  125  apt install traceroute
+  126  traceroute google.com
+  127  nslookup flipkart.com
+  128  man netstat
+  129  netstat
+  130  netstat -tuln
+  131  man ss
+  132  ss
+  133  ss -tuln
+  134  wget https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.119/bin/apache-tomcat-9.0.119.tar.gz
+  135  ls
+  136  rm -rf *
+  137  ls
+  138  curl localhost:80
+  139  apt install nginx -y
+  140  curl localhost:80
+  141  apt remove  nginx -y
+  142  curl localhost:80
+  143  curl -O https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.119/bin/apache-tomcat-9.0.119.tar.gz
+  144  ls
+  145  history
+root@ip-172-31-1-74:~#
